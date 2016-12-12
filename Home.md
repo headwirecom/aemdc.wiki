@@ -16,4 +16,4 @@ Topic how to use
 
 ### Video example how to use
 
-Video how to use
+Video how to use AEMDC [download](video/aemdc-using-08.12.2016.mp4)
