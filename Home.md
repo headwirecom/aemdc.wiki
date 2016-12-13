@@ -112,6 +112,8 @@ Our custom Landing Page editable template "/conf/my-aem-project/settings/wcm/tem
 
     aemdc page siteroot my-aem-project "sling:resourceType=/apps/my-aem-project/components/page/page" "cq:template=/conf/my-aem-project/settings/wcm/templates/landingpage"
 
+![aemdc-siteroot.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-siteroot.jpg)
+
 9) Create policies for editable templates.
 
 Update policies for your needs to allow components for your editable templates. Modify the next resource
