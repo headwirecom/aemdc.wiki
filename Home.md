@@ -218,6 +218,8 @@ Drag and Drop the next components into Layout Container
 
 Unlock structure components.
 
+![aemdc-comp-str-unlock.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-comp-str-unlock.jpg)
+
 20) Allow templates - Author.
 
 - Go to the Sites
