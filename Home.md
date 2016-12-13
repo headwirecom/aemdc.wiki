@@ -28,17 +28,18 @@ Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it mu
     set AEMDC_PATH=C:\mytools\aemdc
     set PATH=%PATH%;%GIT_PATH%\bin;%AEMDC_PATH%\bin
 
-## Use guide
-
 ## Use example and video
 
-[YouTube Video how to use AEMDC](https://www.youtube.com/watch?v=cPZGZgGjBa0)
+As example of AEMDC using the next steps show integration of "Template 1: Landing Page" from 
+https://standards.usa.gov/page-templates/#landing-page
 
 Prerequisites:
 * Installation of AEMDC
 * Installation of Maven
 * Installation of Git
 * Installation of [Adobe Consulting AEM Lazybones Templates](https://github.com/Adobe-Consulting-Services/lazybones-aem-templates)
+
+[YouTube Video how to use AEMDC](https://www.youtube.com/watch?v=cPZGZgGjBa0)
 
 1) Create a new AEM maven project "my-aem-project" using Lazybones project creator.
 
