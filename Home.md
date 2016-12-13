@@ -79,7 +79,11 @@ Modify the aemdc-files templates for you needs.
 
     aemdc confstr project-with-template-type my-aem-project "ranking={Long}1" "aemdc-page-title=AEMDC HTML5 Page" "aemdc-page-description=Template for a AEMDC HTML5 content page." "componentGroup=my-aem-project" "aemdc-page-resourceType=/apps/my-aem-project/components/page/page"
 
+![aemdc-confstr.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-confstr.jpg)
+
 Rename the "aemdc-page" template-type if you want.
+
+![aemdc-page-template-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-template-type.jpg)
 
 5) Create structured page component.
 
