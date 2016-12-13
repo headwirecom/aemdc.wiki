@@ -161,7 +161,7 @@ OR
 
 18) Create a new editable template - Author.
 
-To create a new "landingpage" template, see (https://docs.adobe.com/docs/en/aem/6-2/author/site-page-features/templates.html#Creating a New Template - Author)
+To create a new "landingpage" template, see [Creating a New Template - Author](https://docs.adobe.com/docs/en/aem/6-2/author/site-page-features/templates.html#Creating a New Template - Author)
 
 Go to the Template console at 
 
