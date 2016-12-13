@@ -41,6 +41,10 @@ Prerequisites:
 
 [YouTube Video how to use AEMDC](https://www.youtube.com/watch?v=cPZGZgGjBa0)
 
+[https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube.jpg](https://www.youtube.com/watch?v=cPZGZgGjBa0)
+
+![aemdc-youtube.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube.jpg)
+
 1) Create a new AEM maven project "my-aem-project" using Lazybones project creator.
 
     lazybones create aem-multimodule-project my-aem-project -PgroupId=com.headwire.myaem -PartifactId=my-aem-project -PuseNewNamingConvention=yes -PbundleInBundlesDirectory=no -PbundleArtifactId=my-aem-project.core -PcontentArtifactId=my-aem-project.ui.apps -Pversion=1.0.0-SNAPSHOT -PprojectName="My AEM Project" -PpackageGroup=my-aem-project -PaemVersion=6.2 -PappsFolderName=my-aem-project -PcontentFolderName=my-aem-project -PcreateEditableTemplatesStructure=yes -PconfFolderName=my-aem-project -PcreateDesign=yes -PdesignFolderName=my-aem-project -PcreateMainClientLib=yes -PcreateDependenciesClientLib=no -PenableCodeQuality=no -PcreateRunModeConfigFolders=no -PcreateAuthorAndPublishPerEnv=no -PreconfigureRootMapping=no -PincludeAcsAemCommons=no -PusingSlingModels=yes -PslingModelsPackage=com.headwire.myaem.core -PpurgeDamWorkflows=no
