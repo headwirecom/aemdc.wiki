@@ -51,7 +51,7 @@ Go to parent project "/my-aem-project" and create a configuration file:
 
     aemdc config
 
-![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-config.jpg?token=AMdZ4iJrJz3W-aSwRNIJQTHGJFdsUhnwks5YWWEHwA%3D%3D)
+![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-config.jpg)
 
 This command creates the next configuration file.
     
@@ -66,8 +66,11 @@ Modify it for your needs, for example
 
     aemdc
 
-In the interactive mode clone the "aemdc-files" placeholders project from GitHub or use git command 
+In the interactive mode clone the "aemdc-files" placeholders project from GitHub. 
+![aemdc-files-gitclone.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-files-gitclone.jpg)
 
+ Or use git clone command
+ 
     git clone https://github.com/headwirecom/aemdc-files.git ../aemdc-files
  
 Modify the aemdc-files templates for you needs.
