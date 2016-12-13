@@ -18,8 +18,11 @@ AEMDC allows to prepare different project patterns with placeholders such as AEM
 
 ### Install
 
-Download the last released AEMDC binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases) and extract it to any your tools/"Program Files" directory.
-Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties --> Advanced --> Environmental Variables --> User/System Variables". You can also set the PATH in your cmd/cygwin console start command file like:
+Download the last released AEMDC binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases).
+
+Extract the binary to any your tools / "Program Files" directory.
+
+Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties -> Advanced -> Environmental Variables -> User/System Variables". You can also set the PATH in your cmd/cygwin console start command file like:
 
     set GIT_PATH=C:\Program Files\Git
     set AEMDC_PATH=C:\mytools\aemdc
