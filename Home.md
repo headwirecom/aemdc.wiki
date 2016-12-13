@@ -153,9 +153,13 @@ Put HTML static images and fonts to designs folder under
   
     /etc/designs/my-aem-project
 
+![aemdc-designs.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-designs.jpg)
+
 15) Create client library for JavaScripts and CSS used in your site under
 
     /etc/clientlibs/my-aem-project/main
+
+![aemdc-clientlibs.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-clientlibs.jpg)
 
 16) Update filter.xml
   
