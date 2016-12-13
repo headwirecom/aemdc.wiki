@@ -245,6 +245,8 @@ Unlock structure components.
 	
     /etc/designs/my-aem-project
 	
+![aemdc-page-properties.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-properties.jpg)
+
 - Click "Done" to save and close dialog.
 
 22) Create basic site - Author.
