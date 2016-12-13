@@ -28,7 +28,11 @@ Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it mu
     set AEMDC_PATH=C:\mytools\aemdc
     set PATH=%PATH%;%GIT_PATH%\bin;%AEMDC_PATH%\bin
 
-## Use
+## Use guide
+
+## Use example and video
+
+[YouTube Video how to use AEMDC](https://www.youtube.com/watch?v=cPZGZgGjBa0)
 
 Prerequisites:
 * Installation of AEMDC
@@ -228,8 +232,3 @@ Unlock structure components.
 - Select Publish from the toolbar to open the wizard.  
 - Select the Content Policies to be published in tandem.
 - Select Publish from the toolbar to complete the action.
-
-
-### Video
-
-[YouTube Video how to use AEMDC](https://www.youtube.com/watch?v=cPZGZgGjBa0)
