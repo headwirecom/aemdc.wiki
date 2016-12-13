@@ -51,6 +51,8 @@ Go to parent project "/my-aem-project" and create a configuration file:
 
     aemdc config
 
+![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-config.jpg?token=AMdZ4iJrJz3W-aSwRNIJQTHGJFdsUhnwks5YWWEHwA%3D%3D)
+
 This command creates the next configuration file.
     
     /my-aem-project/aemdc-config.properties
@@ -58,9 +60,7 @@ This command creates the next configuration file.
 Modify it for your needs, for example
 
     TARGET_OSGI_FOLDER={{TARGET_PROJECT_ROOT}}/config
-    TARGET_JAVA_PACKAGE={{TARGET_JAVA_FOLDER}}/com/myco/myaem
-
-![aemdc-config.jpg](images/aemdc-config.jpg)
+    TARGET_JAVA_PACKAGE={{TARGET_JAVA_FOLDER}}/com/headwire/myaem/core
 
 3) Checkout project with placeholders.
 
