@@ -41,9 +41,7 @@ Prerequisites:
 
 [YouTube Video how to use AEMDC](https://www.youtube.com/watch?v=cPZGZgGjBa0)
 
-[https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube.jpg](https://www.youtube.com/watch?v=cPZGZgGjBa0)
-
-![aemdc-youtube.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube.jpg)
+[[https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube.jpg|https://www.youtube.com/watch?v=cPZGZgGjBa0]] 
 
 1) Create a new AEM maven project "my-aem-project" using Lazybones project creator.
 
