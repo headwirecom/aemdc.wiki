@@ -267,3 +267,5 @@ Unlock structure components.
 - Select Publish from the toolbar to open the wizard.  
 - Select the Content Policies to be published in tandem.
 - Select Publish from the toolbar to complete the action.
+
+![aemdc-template-publish.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-template-publish.jpg)
