@@ -4,12 +4,22 @@ https://github.com/headwirecom/aemdc
 
 ### About
 
-AEM Developer Companion (AEMDC) helps to create AEM templates, components, content pages, osgi configurations, AEM 6.2 editable templates structure, java models, services and servlets from predefined templates. AEMDC allows to prepare different project patterns such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for future AEM projects and quickly setup a new project structure and project contents using the sets of command lines.
+AEM Developer Companion (AEMDC) helps to quckly create any resource in your AEM maven project from predefined templates using command lines. Currently it is possible to create:
+* templates
+* components
+* content pages
+* osgi configurations
+* editable templates structure (since AEM 6.2)
+* java models
+* java services
+* java servlets
+
+AEMDC allows to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects and quickly setup a new project structure and project contents using the sets of command lines.
 
 ### Install
 
-Download the last AEMDC released binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases) and extract it to any your tools or "Program Files" directory.
-Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties --> Advanced --> Environmental Variables --> User/System Variables". You can also set path in your cmd/cygwin console start command file like:
+Download the last released AEMDC binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases) and extract it to any your tools/"Program Files" directory.
+Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties --> Advanced --> Environmental Variables --> User/System Variables". You can also set the PATH in your cmd/cygwin console start command file like:
 
     set GIT_PATH=C:\Program Files\Git
     set AEMDC_PATH=C:\mytools\aemdc
