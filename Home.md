@@ -131,7 +131,11 @@ Update policies for your needs to allow components for your editable templates. 
     /apps/my-aem-project/components/content/graphicList
     /apps/my-aem-project/components/content/headings
 
+![aemdc-hero-html.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-hero-html.jpg)
+
 Put fields definition in to components dialogs.
+
+![aemdc-hero-dialog.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-hero-dialog.jpg)
 
 12) Implement component models.
 
