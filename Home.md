@@ -60,6 +60,8 @@ Modify it for your needs, for example
     TARGET_OSGI_FOLDER={{TARGET_PROJECT_ROOT}}/config
     TARGET_JAVA_PACKAGE={{TARGET_JAVA_FOLDER}}/com/myco/myaem
 
+![aemdc-config.jpg](images/aemdc-config.jpg)
+
 3) Checkout project with placeholders.
 
     aemdc
