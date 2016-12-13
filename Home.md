@@ -29,6 +29,6 @@ Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it mu
 
 Topic how to use
 
-### Video example how to use
+### Video
 
-Video how to use AEMDC [download](https://somelinktovideo/video/aemdc-using-08.12.2016.mp4)
+[YouTube Video how to use AEMDC](https://www.youtube.com/watch?v=cPZGZgGjBa0)
