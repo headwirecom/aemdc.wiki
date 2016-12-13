@@ -196,10 +196,14 @@ Go to the Template console at
     http://localhost:4502/libs/wcm/core/content/sites/templates.html/conf
 
 - Select Folder "my-aem-project" and click to "Create" to create a new template.
+![aemdc-create-template.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-create-template.jpg)
 - Select "AEMDC HTML5 Page" template Type, click to "Next".
+![aemdc-page-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-type.jpg)
 - Complete the Template Details with Template Name "landingpage" and Description "Editable template for Landing Page".
 - Select Create. A confirmation will be shown, select Done to return to the template console.
 - For the new template "landingpage" select Enable from the Toolbar, and again in the confirmation dialog.
+
+![aemdc-landingpage-enabled.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-landingpage-enabled.jpg)
 
 19) Editing a Template Structure - Author.
 
