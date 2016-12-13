@@ -96,11 +96,15 @@ Rename the "aemdc-page" template-type if you want.
     aemdc comp component-model content/headings
     aemdc comp component-js content/tagline
 
+![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-comp-shells.jpg)
+
 7) Create component model shells.
 
     aemdc model HeroModel.java hero/Hero.java
     aemdc model SampleSlingModel.java list/GraphicList.java
     aemdc model SampleSlingModel.java section/Headings.java
+
+![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-models.jpg)
 
 8) Create site root content page.
 
