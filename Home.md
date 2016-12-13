@@ -4,7 +4,7 @@ https://github.com/headwirecom/aemdc
 
 ### About
 
-Topic about
+AEM Developer Companion (AEMDC) helps to create AEM templates, components, content pages, osgi configurations, AEM 6.2 editable templates structure, java models, services and servlets from predefined templates. AEMDC allows to prepare different project patterns such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for future AEM projects and quickly setup a new project structure and project contents using the sets of command lines.
 
 ### Install
 
