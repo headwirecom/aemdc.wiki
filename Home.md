@@ -8,7 +8,8 @@ AEM Developer Companion (AEMDC) helps to create AEM templates, components, conte
 
 ### Install
 
-Download the last AEMDC released binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases) and extract it to any your tools or "program files" directory. Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems --> Extended --> Environments --> User/System Variables". You can also set path in your cmd/cygwin console start command file like:
+Download the last AEMDC released binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases) and extract it to any your tools or "Program Files" directory.
+Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties --> Advanced --> Environmental Variables --> User/System Variables". You can also set path in your cmd/cygwin console start command file like:
 
     set GIT_PATH=C:\Program Files\Git
     set AEMDC_PATH=C:\mytools\aemdc
