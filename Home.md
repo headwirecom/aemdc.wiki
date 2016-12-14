@@ -7,20 +7,20 @@ https://github.com/headwirecom/aemdc
 AEM Developer Companion (AEMDC) can be used to quckly create any resource in your AEM maven project from predefined templates using the command line. Currently it is possible to create:
 * templates
 * components
-* editable templates structure (since AEM 6.2) with template types
+* editable template structures (since AEM 6.2) with template types
 * content pages
 * osgi configurations
 * java models
 * java services
 * java servlets
 
-AEMDC allows to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects and quickly setup a new project structure and project contents using the sets of command lines.
+AEMDC allows the developer to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects and quickly setup a new project structure and contents using a sets of command lines.
 
 ## Install
 
 Download the last released AEMDC binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases).
 
-Extract the binary to any your tools / "Program Files" directory.
+Extract the binary to your tools / "Program Files" directory.
 
 Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties -> Advanced -> Environmental Variables -> User/System Variables". You can also set the PATH in your cmd/cygwin console start command file like:
 
@@ -28,7 +28,7 @@ Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it mu
     set AEMDC_PATH=C:\mytools\aemdc
     set PATH=%PATH%;%GIT_PATH%\bin;%AEMDC_PATH%\bin
 
-## Use example and video
+## Video Tutorial
 
 As example of AEMDC using the next steps show integration of "Template 1: Landing Page" from 
 https://standards.usa.gov/page-templates/#landing-page
@@ -42,7 +42,7 @@ Prerequisites:
 YouTube Video how to use AEMDC.
 [![YouTube Video how to use AEMDC](https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube-small.jpg)](https://www.youtube.com/watch?v=cPZGZgGjBa0])
 
-1) Create a new AEM maven project "my-aem-project" using Lazybones project creator.
+1) Create a new AEM maven project "my-aem-project" using the Lazybones project creator.
 
     lazybones create aem-multimodule-project my-aem-project -PgroupId=com.headwire.myaem -PartifactId=my-aem-project -PuseNewNamingConvention=yes -PbundleInBundlesDirectory=no -PbundleArtifactId=my-aem-project.core -PcontentArtifactId=my-aem-project.ui.apps -Pversion=1.0.0-SNAPSHOT -PprojectName="My AEM Project" -PpackageGroup=my-aem-project -PaemVersion=6.2 -PappsFolderName=my-aem-project -PcontentFolderName=my-aem-project -PcreateEditableTemplatesStructure=yes -PconfFolderName=my-aem-project -PcreateDesign=yes -PdesignFolderName=my-aem-project -PcreateMainClientLib=yes -PcreateDependenciesClientLib=no -PenableCodeQuality=no -PcreateRunModeConfigFolders=no -PcreateAuthorAndPublishPerEnv=no -PreconfigureRootMapping=no -PincludeAcsAemCommons=no -PusingSlingModels=yes -PslingModelsPackage=com.headwire.myaem.core -PpurgeDamWorkflows=no
 
@@ -74,7 +74,7 @@ In the interactive mode clone the "aemdc-files" placeholders project from GitHub
  
     git clone https://github.com/headwirecom/aemdc-files.git ../aemdc-files
  
-Modify the aemdc-files templates for you needs.
+Modify the aemdc-file templates as needed for your project
  
 4) Create editable template structure with template-type.
 
@@ -82,7 +82,7 @@ Modify the aemdc-files templates for you needs.
 
 ![aemdc-confstr.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-confstr.jpg)
 
-Rename the "aemdc-page" template-type if you want.
+If desired, rename the "aemdc-page" template-type.
 
 ![aemdc-page-template-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-template-type.jpg)
 
@@ -117,7 +117,7 @@ Our custom Landing Page editable template "/conf/my-aem-project/settings/wcm/tem
 
 9) Create policies for editable templates.
 
-Update policies for your needs to allow components for your editable templates. Modify the next resource
+Update policies as needed to allow components for your editable templates. Modify the next resource
 	
     /conf/my-aem-project/settings/wcm/policies/.content.xml
 
@@ -134,7 +134,7 @@ Update policies for your needs to allow components for your editable templates. 
 
 ![aemdc-hero-html.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-hero-html.jpg)
 
-Put fields definition in to components dialogs.
+Put field definition in to components dialogs.
 
 ![aemdc-hero-dialog.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-hero-dialog.jpg)
 
@@ -144,7 +144,7 @@ Put fields definition in to components dialogs.
     /src/main/java/com/headwire/myaem/core/models/list/GraphicList.java
     /src/main/java/com/headwire/myaem/core/models/section/Headings.java
 
-13) Implement component JavaScripts.
+13) Implement component JavaScript.
 
     /apps/my-aem-project/components/content/tagline/tagline.js
 
@@ -156,7 +156,7 @@ Put HTML static images and fonts to designs folder under
 
 ![aemdc-designs.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-designs.jpg)
 
-15) Create client library for JavaScripts and CSS used in your site under
+15) Create client library for JavaScript and CSS used in your site under
 
     /etc/clientlibs/my-aem-project/main
 
@@ -203,7 +203,7 @@ Go to the Template console at
 
 ![aemdc-page-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-type.jpg)
 
-- Complete the Template Details with Template Name "landingpage" and Description "Editable template for Landing Page".
+- Complete the Template Details with Template Name: "landingpage" and Description: "Editable template for Landing Page".
 - Select Create. A confirmation will be shown, select Done to return to the template console.
 - For the new template "landingpage" select Enable from the Toolbar, and again in the confirmation dialog.
 
@@ -213,7 +213,7 @@ Go to the Template console at
 
     http://localhost:4502/editor.html/conf/my-aem-project/settings/wcm/templates/landingpage/structure.html
 
-Drag and Drop the next components into Layout Container
+Drag and Drop the following components into Layout Container:
 
     /apps/my-aem-project/components/content/hero
     /apps/my-aem-project/components/content/tagline
