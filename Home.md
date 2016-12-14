@@ -4,7 +4,7 @@ https://github.com/headwirecom/aemdc
 
 ## About
 
-AEM Developer Companion (AEMDC) helps to quckly create any resource in your AEM maven project from predefined templates using command lines. Currently it is possible to create:
+AEM Developer Companion (AEMDC) can be used to quckly create any resource in your AEM maven project from predefined templates using the command line. Currently it is possible to create:
 * templates
 * components
 * editable templates structure (since AEM 6.2) with template types
