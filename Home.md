@@ -22,11 +22,12 @@ Download the last released AEMDC binary ".zip" or "tar.gz" file from (https://gi
 
 Extract the binary to your tools / "Program Files" directory.
 
-Set the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties -> Advanced -> Environmental Variables -> User/System Variables". You can also set the PATH in your cmd/cygwin console start command file like:
+Set the JAVA_HOME and GIT_HOME global ENV variables, as well as the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under "Systems Properties -> Advanced -> Environmental Variables -> User/System Variables". You can also set the PATH in your cmd/cygwin console start command file like:
 
-    set GIT_PATH=C:\Program Files\Git
-    set AEMDC_PATH=C:\mytools\aemdc
-    set PATH=%PATH%;%GIT_PATH%\bin;%AEMDC_PATH%\bin
+    set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_102
+    set GIT_HOME=C:\Program Files\Git
+    set AEMDC_HOME=C:\Program Files\aemdc
+    set PATH=%PATH%;%JAVA_HOME%\bin;%GIT_HOME%\bin;%AEMDC_HOME%\bin
 
 ## Video Tutorial
 
