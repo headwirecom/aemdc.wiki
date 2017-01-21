@@ -61,8 +61,8 @@ This command creates the next configuration file.
 
 Modify it for your needs, for example
 
-    TARGET_OSGI_FOLDER={{TARGET_PROJECT_ROOT}}/config
-    TARGET_JAVA_PACKAGE={{TARGET_JAVA_FOLDER}}/com/headwire/myaem/core
+    TARGET_JAVA_PACKAGE_FOLDER={{TARGET_JAVA_FOLDER}}/com/headwire/myaem/core
+    TARGET_OSGI_SUBFOLDER=/configuration
 
 3) Checkout project with placeholders.
 
@@ -89,22 +89,22 @@ If desired, rename the "aemdc-page" template-type.
 
 5) Create structured page component.
 
-    aemdc comp contentpage page/page
+    aemdc component component-page page/page
 
 6) Create paragraph component shells.
 
-    aemdc comp component-model content/hero "comp-model=com.headwire.myaem.core.models.hero.Hero"
-    aemdc comp component-model content/graphicList
-    aemdc comp component-model content/headings
-    aemdc comp component-js content/tagline
+    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.models.hero.Hero"
+    aemdc component component-model content/graphicList
+    aemdc component component-model content/headings
+    aemdc component component-js content/tagline
 
 ![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-comp-shells.jpg)
 
 7) Create component model shells.
 
-    aemdc model HeroModel.java hero/Hero.java
-    aemdc model SampleSlingModel.java list/GraphicList.java
-    aemdc model SampleSlingModel.java section/Headings.java
+    aemdc model hero hero "java-class=Hero"
+    aemdc model sling list "java-class=GraphicList"
+    aemdc model sling section "java-class=Headings"
 
 ![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-models.jpg)
 
