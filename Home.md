@@ -45,7 +45,7 @@ YouTube Video how to use AEMDC.
 
 1) Create a new AEM maven project "my-aem-project" using the Lazybones project creator.
 
-    lazybones create aem-multimodule-project my-aem-project -PgroupId=com.headwire.myaem -PartifactId=my-aem-project -PuseNewNamingConvention=yes -PbundleInBundlesDirectory=no -PbundleArtifactId=my-aem-project.core -PcontentArtifactId=my-aem-project.ui.apps -Pversion=1.0.0-SNAPSHOT -PprojectName="My AEM Project" -PpackageGroup=my-aem-project -PaemVersion=6.2 -PappsFolderName=my-aem-project -PcontentFolderName=my-aem-project -PcreateEditableTemplatesStructure=yes -PconfFolderName=my-aem-project -PcreateDesign=yes -PdesignFolderName=my-aem-project -PcreateMainClientLib=yes -PcreateDependenciesClientLib=no -PenableCodeQuality=no -PcreateRunModeConfigFolders=no -PcreateAuthorAndPublishPerEnv=no -PreconfigureRootMapping=no -PincludeAcsAemCommons=no -PusingSlingModels=yes -PslingModelsPackage=com.headwire.myaem.core -PpurgeDamWorkflows=no
+    lazybones create aem-multimodule-project my-aem-project -PgroupId=com.headwire.myaem -PartifactId=my-aem-project -PuseNewNamingConvention=yes -PbundleInBundlesDirectory=no -PbundleArtifactId=my-aem-project.core -PcontentArtifactId=my-aem-project.ui.apps -Pversion=1.0.0-SNAPSHOT -PprojectName="My AEM Project" -PpackageGroup=my-aem-project -PaemVersion=6.2 -PappsFolderName=my-aem-project -PcontentFolderName=my-aem-project -PcreateEditableTemplatesStructure=yes -PconfFolderName=my-aem-project -PcreateDesign=yes -PdesignFolderName=my-aem-project -PcreateMainClientLib=yes -PcreateDependenciesClientLib=no -PenableCodeQuality=no -PcreateRunModeConfigFolders=no -PcreateAuthorAndPublishPerEnv=no -PreconfigureRootMapping=no -PincludeAcsAemCommons=no -PusingSlingModels=yes -PslingModelsPackage=com.headwire.myaem.core.model -PpurgeDamWorkflows=no
 
 2) Create configuration properties.
 
@@ -93,7 +93,7 @@ If desired, rename the "aemdc-page" template-type.
 
 6) Create paragraph component shells.
 
-    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.models.hero.Hero"
+    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.model.hero.Hero"
     aemdc component component-model content/graphicList
     aemdc component component-model content/headings
     aemdc component component-js content/tagline
@@ -141,9 +141,9 @@ Put field definition in to components dialogs.
 
 12) Implement component models.
 
-    /src/main/java/com/headwire/myaem/core/models/hero/Hero.java
-    /src/main/java/com/headwire/myaem/core/models/list/GraphicList.java
-    /src/main/java/com/headwire/myaem/core/models/section/Headings.java
+    /src/main/java/com/headwire/myaem/core/model/hero/Hero.java
+    /src/main/java/com/headwire/myaem/core/model/list/GraphicList.java
+    /src/main/java/com/headwire/myaem/core/model/section/Headings.java
 
 13) Implement component JavaScript.
 
