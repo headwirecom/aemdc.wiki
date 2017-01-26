@@ -105,8 +105,8 @@ If desired, rename the "aemdc-page" template-type.
 7) Create component model shells.
 
     aemdc model wcmusepojo hero "java-class=Hero"
-    aemdc model sling list "java-class=GraphicList"
-    aemdc model sling section "java-class=Headings"
+    aemdc model resourcemodel list "java-class=GraphicList"
+    aemdc model resourcemodel section "java-class=Headings"
 
 ![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-models.jpg)
 
