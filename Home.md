@@ -4,7 +4,7 @@ https://github.com/headwirecom/aemdc
 
 ## About
 
-AEM Developer Companion (AEMDC) can be used to quckly create any resource in your AEM maven project from predefined templates using the command line. Currently it is possible to create:
+AEM Developer Companion (AEMDC) can be used to quickly create any resource in your AEM maven project from predefined templates using the command line or a gui. Currently it is possible to create:
 * templates
 * components
 * editable template structures (since AEM 6.2) with template types
@@ -31,7 +31,7 @@ Set the JAVA_HOME and GIT_HOME global ENV variables, as well as the path to AEMD
 
 ## Video Tutorial
 
-As example of AEMDC using the next steps show integration of "Template 1: Landing Page" from 
+As an example on how to use AEMDC the steps below show the integration of "Template 1: Landing Page" from 
 https://standards.usa.gov/page-templates/#landing-page
 
 Prerequisites:
@@ -39,6 +39,8 @@ Prerequisites:
 * Installation of Maven
 * Installation of Git
 * Installation of [Adobe Consulting AEM Lazybones Templates](https://github.com/Adobe-Consulting-Services/lazybones-aem-templates)
+
+This tutorial uses the aemdc command line interface, however, you can also use the graphical user interface instead by using aemdcgui
 
 YouTube Video how to use AEMDC.
 [![YouTube Video how to use AEMDC](https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube-small.jpg)](https://www.youtube.com/watch?v=cPZGZgGjBa0])
