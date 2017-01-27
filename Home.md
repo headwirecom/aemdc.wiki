@@ -95,18 +95,18 @@ If desired, rename the "aemdc-page" template-type.
 
 6) Create paragraph component shells.
 
-    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.model.hero.Hero"
-    aemdc component component-model content/graphicList
-    aemdc component component-model content/headings
+    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.model.content.hero.HeroImpl"
+    aemdc component component-model content/graphicList "comp-model=com.headwire.myaem.core.model.list.graphicListImpl"
+    aemdc component component-model content/headings "comp-model=com.headwire.myaem.core.model.content.section.HeadingsImpl"
     aemdc component component-js content/tagline
 
 ![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-comp-shells.jpg)
 
 7) Create component model shells.
 
-    aemdc model wcmusepojo hero "java-class=Hero"
+    aemdc model wcmusepojo content/hero
     aemdc model resourcemodel list "java-class=GraphicList"
-    aemdc model resourcemodel section "java-class=Headings"
+    aemdc model requestmodel content/section "java-class=Headings"
 
 ![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-models.jpg)
 
@@ -143,9 +143,12 @@ Put field definition in to components dialogs.
 
 12) Implement component models.
 
-    /src/main/java/com/headwire/myaem/core/model/hero/Hero.java
+    /src/main/java/com/headwire/myaem/core/model/content/hero/Hero.java
+    /src/main/java/com/headwire/myaem/core/model/content/hero/HeroImpl.java
+    /src/main/java/com/headwire/myaem/core/model/content/section/Headings.java
+    /src/main/java/com/headwire/myaem/core/model/content/section/HeadingsImpl.java
     /src/main/java/com/headwire/myaem/core/model/list/GraphicList.java
-    /src/main/java/com/headwire/myaem/core/model/section/Headings.java
+    /src/main/java/com/headwire/myaem/core/model/list/GraphicListImpl.java
 
 13) Implement component JavaScript.
 
@@ -208,7 +211,8 @@ Go to the Template console at
 
 - Complete the Template Details with Template Name: "landingpage" and Description: "Editable template for Landing Page".
 - Select Create. A confirmation will be shown, select Done to return to the template console.
-- For the new template "landingpage" select Enable from the Toolbar, and again in the confirmation dialog.
+- Select the new created template "landingpage".
+- Select Enable from the Toolbar, and again in the confirmation dialog.
 
 ![aemdc-landingpage-enabled.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-landingpage-enabled.jpg)
 
