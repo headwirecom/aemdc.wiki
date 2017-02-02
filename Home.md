@@ -13,6 +13,7 @@ AEM Developer Companion (AEMDC) can be used to quickly create any resource in yo
 * java models
 * java services
 * java servlets
+* java filters
 
 AEMDC allows the developer to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects and quickly setup a new project structure and contents using a sets of command lines.
 
@@ -95,9 +96,9 @@ If desired, rename the "aemdc-page" template-type.
 
 6) Create paragraph component shells.
 
-    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.model.content.hero.HeroImpl"
-    aemdc component component-model content/graphicList "comp-model=com.headwire.myaem.core.model.list.graphicListImpl"
-    aemdc component component-model content/headings "comp-model=com.headwire.myaem.core.model.content.section.HeadingsImpl"
+    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.model.content.impl.HeroImpl"
+    aemdc component component-model content/graphicList "comp-model=com.headwire.myaem.core.model.impl.GraphicListImpl"
+    aemdc component component-model content/headings "comp-model=com.headwire.myaem.core.model.content.impl.HeadingsImpl"
     aemdc component component-js content/tagline
 
 ![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-comp-shells.jpg)
@@ -105,8 +106,8 @@ If desired, rename the "aemdc-page" template-type.
 7) Create component model shells.
 
     aemdc model wcmusepojo content/hero
-    aemdc model resourcemodel list "java-class=GraphicList"
-    aemdc model requestmodel content/section "java-class=Headings"
+    aemdc model resourcemodel GraphicList
+    aemdc model requestmodel content/Headings
 
 ![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-models.jpg)
 
@@ -143,12 +144,12 @@ Put field definition in to components dialogs.
 
 12) Implement component models.
 
-    /src/main/java/com/headwire/myaem/core/model/content/hero/Hero.java
-    /src/main/java/com/headwire/myaem/core/model/content/hero/HeroImpl.java
-    /src/main/java/com/headwire/myaem/core/model/content/section/Headings.java
-    /src/main/java/com/headwire/myaem/core/model/content/section/HeadingsImpl.java
-    /src/main/java/com/headwire/myaem/core/model/list/GraphicList.java
-    /src/main/java/com/headwire/myaem/core/model/list/GraphicListImpl.java
+    /src/main/java/com/headwire/myaem/core/model/content/Hero.java
+    /src/main/java/com/headwire/myaem/core/model/content/impl/HeroImpl.java
+    /src/main/java/com/headwire/myaem/core/model/content/Headings.java
+    /src/main/java/com/headwire/myaem/core/model/content/impl/HeadingsImpl.java
+    /src/main/java/com/headwire/myaem/core/model/GraphicList.java
+    /src/main/java/com/headwire/myaem/core/model/impl/GraphicListImpl.java
 
 13) Implement component JavaScript.
 
