@@ -32,4 +32,4 @@ Set the JAVA_HOME and GIT_HOME global ENV variables, as well as the path to AEMD
 
 ## How To Use
 
-(https://github.com/headwirecom/aemdc/wiki/How-To-Use)
+[Tutorial](https://github.com/headwirecom/aemdc/wiki/How-To-Use)

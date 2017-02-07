@@ -14,7 +14,8 @@ This tutorial uses the aemdc command line interface, however, you can also use t
 YouTube Video how to use AEMDC.
 [![YouTube Video how to use AEMDC](https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube-small.jpg)](https://www.youtube.com/watch?v=cPZGZgGjBa0])
 
-## Project Setup Tutorial
+
+## Example Project Tutorial
 
 1) Create a new AEM maven project "my-aem-project" using the Lazybones project creator.
 
