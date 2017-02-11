@@ -1,7 +1,8 @@
-## Video Tutorial
+## AEM project creation
 
 As an example on how to use AEMDC the steps below show the integration of "Template 1: Landing Page" from 
-https://standards.usa.gov/page-templates/#landing-page
+
+	https://standards.usa.gov/page-templates/#landing-page
 
 Prerequisites:
 * Installation of AEMDC
@@ -9,13 +10,15 @@ Prerequisites:
 * Installation of Git
 * Installation of [Adobe Consulting AEM Lazybones Templates](https://github.com/Adobe-Consulting-Services/lazybones-aem-templates)
 
-This tutorial uses the aemdc command line interface, however, you can also use the graphical user interface instead by using aemdcgui
+## Video Tutorial
+
+This tutorial uses the AEMDC command line interface, however, you can also use the graphical user interface instead by using `aemdcgui` command.
 
 YouTube Video how to use AEMDC.
 [![YouTube Video how to use AEMDC](https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube-small.jpg)](https://www.youtube.com/watch?v=cPZGZgGjBa0])
 
 
-## Example Project Tutorial
+## Step-by-step Tutorial
 
 1) Create a new AEM maven project "my-aem-project" using the Lazybones project creator.
 
