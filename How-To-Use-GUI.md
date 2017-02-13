@@ -14,5 +14,5 @@ Prerequisites for AEM project creation
 
 ![aemdcgui-interface.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdcgui-interface.jpg)
 
-4) Use AEMDC GUI go through the same steps as described in Step-By-Step Tutorial for command line to create your templates and components.
+4) Use AEMDC GUI and go through the same steps as described in Step-By-Step Tutorial for command line to create your templates and components.
   
