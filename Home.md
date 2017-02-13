@@ -38,7 +38,7 @@ To configurate AEMDC go to your parent maven project folder (for example `/my-ae
 
 This command creates an AEMDC configuration file with all possible properties and default values. In case your maven project has been created using AEM Lazybones Template Tool and there is a layzybones properties file then some property values from this file 
 
-	/my-aem-project/.lazybones/stored-params.properties
+    /my-aem-project/.lazybones/stored-params.properties
 
 will be transfered to the AEMDC configuration file. 
     
@@ -86,7 +86,7 @@ Checkout the templates examples from the next GitHub repository and use them as 
 
 Each template must have a structure as follows:
 
-1. Configuration files.
+### 1. Configuration files.
 
 	/<template-type>/config.properties
 
@@ -147,17 +147,17 @@ The reserved placeholders below can be used in the template file names/paths:
 
 The reserved placeholders below can be used inside of template files:
 
-	{{ java-class }}
-	{{ java-package }}
-	{{ java-interface-package }}
+    {{ java-class }}
+    {{ java-package }}
+    {{ java-interface-package }}
 
-2. Help for command line for template type, name, target name and arguments, as well as help for AEMDC GUI.
+### 2. Help for command line options and GUI.
 
-	/<template-type>/help/help-type.txt
-	/<template-type>/help/help-name.txt
-	/<template-type>/help/help-targetname.txt
-	/<template-type>/help/help-args.txt
-	/<template-type>/help/help-gui.txt
+    /<template-type>/help/help-type.txt
+    /<template-type>/help/help-name.txt
+    /<template-type>/help/help-targetname.txt
+    /<template-type>/help/help-args.txt
+    /<template-type>/help/help-gui.txt
 
 Also possible to add templates own help.
 
@@ -167,7 +167,7 @@ Also possible to add templates own help.
 	/<template-type>/<template-name>/help/help-args.txt
 	/<template-type>/<template-name>/help/help-gui.txt
 
-3. Template files with placeholders.
+### 3. Template files with placeholders.
 
 	/<template-type>/<template-name>/files/<path-to-template>/<template-name>/<template files>
 	
@@ -182,7 +182,7 @@ For example:
 
 [Command Line Tutorial](https://github.com/headwirecom/aemdc/wiki/How-To-Use)
 
-## How To Use AEMDC GUI tutorial
+## How To Use GUI tutorial
 
 [GUI Tutorial](https://github.com/headwirecom/aemdc/wiki/How-To-Use-GUI)
 
