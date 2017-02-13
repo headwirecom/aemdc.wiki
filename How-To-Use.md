@@ -10,15 +10,10 @@ Prerequisites:
 * Installation of Git
 * Installation of [Adobe Consulting AEM Lazybones Templates](https://github.com/Adobe-Consulting-Services/lazybones-aem-templates)
 
-## Video Tutorial
-
-This tutorial uses the AEMDC command line interface, however, you can also use the graphical user interface instead by using `aemdcgui` command.
-
-YouTube Video how to use AEMDC.
-[![YouTube Video how to use AEMDC](https://github.com/headwirecom/aemdc/wiki/images/aemdc-youtube-small.jpg)](https://www.youtube.com/watch?v=cPZGZgGjBa0])
-
 
 ## Step-by-step Tutorial
+
+This tutorial uses the AEMDC command line interface, however, you can also use the graphical user interface instead by using `aemdcgui` command.
 
 1) Create a new AEM maven project "my-aem-project" using the Lazybones project creator.
 
