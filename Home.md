@@ -78,11 +78,105 @@ All properties can be modified for your needs. Property name can be used as plac
 
 ## Templates setup
 
-AEMDC allows the developer to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects and quickly setup a new project structure and contents using a sets of command lines.
+AEMDC allows the developer to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects and quickly setup a new project structure and contents using a sets of command lines or graphical user interface.
 
-Checkout the templates examples from the next GitHub repo and use them as templates basis for your project.
+Checkout the templates examples from the next GitHub repository and use them as templates basis for your project.
 
 	https://github.com/headwirecom/aemdc-files 
+
+Each template must have a structure as follows:
+
+1. Configuration files.
+
+	/<template-type>/config.properties
+
+Example:
+
+	# Source folder
+	SOURCE_TYPE_FOLDER={{SOURCE_TYPES_FOLDER}}/component
+	
+	# Target folder
+	TARGET_TYPE_FOLDER={{TARGET_PROJECT_ROOT}}/components
+	
+	# Command menu: COPY_DIR,COPY_FILE,COPY_FILES,CREATE_FILE_FROM_RESOURCE,REPLACE_PH,REPLACE_PATH_PH,HELP
+	COMMAND_MENU=COPY_DIR,REPLACE_PH,REPLACE_PATH_PH
+	
+	# Available template structure: DIR, FILE
+	TEMPLATE_STRUCTURE=DIR
+	
+	# Default placeholders
+	_jcr\:title={{targetname}}
+	_jcr\:description={{targetname}}
+	_targetname={{targetname}}
+	_componentGroup={{TARGET_PROJECT_APPS_FOLDER}}
+
+Template own configuration file which properties have more priority in compare with template type config properties.
+
+	/<template-type>/<template-name>/config.properties
+	
+Example:
+
+	# Source folder
+	SOURCE_TYPE_FOLDER={{SOURCE_TYPES_FOLDER}}/component/component-js/files/ui.apps/src/main/content/jcr_root/apps/project/components
+
+	# Default placeholders
+	_jcr\:title={{targetname}}Component
+
+Below are all of the possible template configuration properties available in the current version of AEMDC.
+
+| Description                     | Mandatory | Property Name       | Default | Possible values |
+|---------------------------------|-----------|---------------------|---------|-----------------|
+| Template definition folder path | yes       | SOURCE_TYPE_FOLDER  | ''      |                 |
+| Target folder path              | yes       | TARGET_TYPE_FOLDER  | ''      |                 |
+| Command menu list               | yes       | COMMAND_MENU        | ''      | COPY_DIR, COPY_FILE, COPY_FILES, CREATE_FILE_FROM_RESOURCE, REPLACE_PH, REPLACE_PATH_PH, HELP |
+| Template structure              | yes       | TEMPLATE_STRUCTURE  | DIR     | DIR, FILE       |
+| Default placeholders            | no        | _<placeholder-name> | ''      |                 |
+
+All properties defined in the aemdc-config.properties such as `SOURCE_TYPES_FOLDER` for example can be used as placeholders in the template configuration.
+The reserved placeholders below can be also used in the template configuration file:
+
+	{{targetCompModel}}
+	{{runmode}}
+
+The reserved placeholders below can be used in the template file names/paths:
+
+	{{targetname}}
+	{{targetCompModel}}
+	{{runmode}}
+	{{java-class}}
+
+The reserved placeholders below can be used inside of template files:
+
+	{{ java-class }}
+	{{ java-package }}
+	{{ java-interface-package }}
+
+2. Help for command line for template type, name, target name and arguments, as well as help for AEMDC GUI.
+
+	/<template-type>/help/help-type.txt
+	/<template-type>/help/help-name.txt
+	/<template-type>/help/help-targetname.txt
+	/<template-type>/help/help-args.txt
+	/<template-type>/help/help-gui.txt
+
+Also possible to add templates own help.
+
+	/<template-type>/<template-name>/help/help-type.txt
+	/<template-type>/<template-name>/help/help-name.txt
+	/<template-type>/<template-name>/help/help-targetname.txt
+	/<template-type>/<template-name>/help/help-args.txt
+	/<template-type>/<template-name>/help/help-gui.txt
+
+3. Template files with placeholders.
+
+	/<template-type>/<template-name>/files/<path-to-template>/<template-name>/<template files>
+	
+For example:
+
+	/component/component-js/files/ui.apps/src/main/content/jcr_root/apps/project/components/component-js/.content.xml
+	/component/component-js/files/ui.apps/src/main/content/jcr_root/apps/project/components/component-js/{{targetname}}.html
+	/component/component-js/files/ui.apps/src/main/content/jcr_root/apps/project/components/component-js/dialog.xml
+
 
 ## How To Use command line tutorial
 
