@@ -122,15 +122,26 @@ Example:
 	# Default placeholders
 	_jcr\:title={{targetname}}Component
 
+There is a special reserved `compound` template type to execute actions for multiple other templates with one command.
+	
+	/compound/config.properties
+	/compound/<template-name>/config.properties
+
+Example:
+
+	# Source types and template names
+	COMPOUND=component:component-model,model:resourcemodel
+
 Below are all of the possible template configuration properties available in the current version of AEMDC.
 
 | Description                     | Mandatory | Property Name       | Default | Possible values |
 |---------------------------------|-----------|---------------------|---------|-----------------|
-| Template definition folder path | yes       | SOURCE_TYPE_FOLDER  | ''      |                 |
-| Target folder path              | yes       | TARGET_TYPE_FOLDER  | ''      |                 |
+| Template definition folder path | yes       | SOURCE_TYPE_FOLDER  | ''      | *               |
+| Target folder path              | yes       | TARGET_TYPE_FOLDER  | ''      | *               |
 | Command menu list               | yes       | COMMAND_MENU        | ''      | COPY_DIR, COPY_FILE, COPY_FILES, CREATE_FILE_FROM_RESOURCE, REPLACE_PH, REPLACE_PATH_PH, HELP |
 | Template structure              | yes       | TEMPLATE_STRUCTURE  | DIR     | DIR, FILE       |
-| Default placeholders            | no        | _\<placeholder-name\> | ''      |                 |
+| Default placeholders            | no        | _\<placeholder-name\> | ''    | *               |
+| Compound templates list         | only for compound type | COMPOUND | ''    | <template-type>:<template-name>,... |
 
 All properties defined in the aemdc-config.properties such as `SOURCE_TYPES_FOLDER` for example can be used as placeholders in the template configuration.
 The reserved placeholders below can be also used in the template configuration file:
@@ -178,11 +189,7 @@ For example:
 	/component/component-js/files/ui.apps/src/main/content/jcr_root/apps/project/components/component-js/dialog.xml
 
 
-## How To Use command line tutorial
+## How To Use tutorial
 
-[Command Line Tutorial](https://github.com/headwirecom/aemdc/wiki/How-To-Use)
-
-## How To Use GUI tutorial
-
-[GUI Tutorial](https://github.com/headwirecom/aemdc/wiki/How-To-Use-GUI)
+[AEMDC GUI Tutorial](https://github.com/headwirecom/aemdc/wiki/How-To-Use)
 
