@@ -25,7 +25,7 @@ Go to parent project "/my-aem-project" and create a configuration file:
 
     aemdc config
 
-![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-config.jpg)
+![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-config.jpg)
 
 This command creates the next configuration file.
     
@@ -41,7 +41,7 @@ Modify it for your needs, for example
     aemdc
 
 In the interactive mode clone the "aemdc-files" placeholders project from GitHub. 
-![aemdc-files-gitclone.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-files-gitclone.jpg)
+![aemdc-files-gitclone.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-files-gitclone.jpg)
 
  Or use git clone command
  
@@ -53,11 +53,11 @@ Modify the aemdc-file templates as needed for your project
 
     aemdc confstr project-with-template-type my-aem-project "ranking={Long}1" "aemdc-page-title=AEMDC HTML5 Page" "aemdc-page-description=Template for a AEMDC HTML5 content page." "componentGroup=my-aem-project" "aemdc-page-resourceType=/apps/my-aem-project/components/page/page"
 
-![aemdc-confstr.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-confstr.jpg)
+![aemdc-confstr.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-confstr.jpg)
 
 If desired, rename the "aemdc-page" template-type.
 
-![aemdc-page-template-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-template-type.jpg)
+![aemdc-page-template-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-page-template-type.jpg)
 
 5) Create structured page component.
 
@@ -70,7 +70,7 @@ If desired, rename the "aemdc-page" template-type.
     aemdc component component-model content/headings "comp-model=com.headwire.myaem.core.model.content.impl.HeadingsImpl"
     aemdc component component-js content/tagline
 
-![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-comp-shells.jpg)
+![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-comp-shells.jpg)
 
 7) Create component model shells.
 
@@ -78,7 +78,7 @@ If desired, rename the "aemdc-page" template-type.
     aemdc model resourcemodel GraphicList
     aemdc model requestmodel content/Headings
 
-![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-models.jpg)
+![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-models.jpg)
 
 8) Create site root content page.
 
@@ -86,7 +86,7 @@ Our custom Landing Page editable template "/conf/my-aem-project/settings/wcm/tem
 
     aemdc page siteroot my-aem-project "sling:resourceType=/apps/my-aem-project/components/page/page" "cq:template=/conf/my-aem-project/settings/wcm/templates/landingpage"
 
-![aemdc-siteroot.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-siteroot.jpg)
+![aemdc-siteroot.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-siteroot.jpg)
 
 9) Create policies for editable templates.
 
@@ -105,11 +105,11 @@ Update policies as needed to allow components for your editable templates. Modif
     /apps/my-aem-project/components/content/graphicList
     /apps/my-aem-project/components/content/headings
 
-![aemdc-hero-html.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-hero-html.jpg)
+![aemdc-hero-html.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-hero-html.jpg)
 
 Put field definition in to components dialogs.
 
-![aemdc-hero-dialog.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-hero-dialog.jpg)
+![aemdc-hero-dialog.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-hero-dialog.jpg)
 
 12) Implement component models.
 
@@ -130,13 +130,13 @@ Put HTML static images and fonts to designs folder under
   
     /etc/designs/my-aem-project
 
-![aemdc-designs.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-designs.jpg)
+![aemdc-designs.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-designs.jpg)
 
 15) Create client library for JavaScript and CSS used in your site under
 
     /etc/clientlibs/my-aem-project/main
 
-![aemdc-clientlibs.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-clientlibs.jpg)
+![aemdc-clientlibs.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-clientlibs.jpg)
 
 16) Update filter.xml
   
@@ -172,19 +172,19 @@ Go to the Template console at
 
     http://localhost:4502/libs/wcm/core/content/sites/templates.html/conf
 
-![aemdc-create-template.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-create-template.jpg)
+![aemdc-create-template.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-create-template.jpg)
 
 - Select Folder "my-aem-project" and click to "Create" to create a new template.
 - Select "AEMDC HTML5 Page" template Type, click to "Next".
 
-![aemdc-page-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-type.jpg)
+![aemdc-page-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-page-type.jpg)
 
 - Complete the Template Details with Template Name: "landingpage" and Description: "Editable template for Landing Page".
 - Select Create. A confirmation will be shown, select Done to return to the template console.
 - Select the new created template "landingpage".
 - Select Enable from the Toolbar, and again in the confirmation dialog.
 
-![aemdc-landingpage-enabled.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-landingpage-enabled.jpg)
+![aemdc-landingpage-enabled.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-landingpage-enabled.jpg)
 
 19) Editing a Template Structure - Author.
 
@@ -199,7 +199,7 @@ Drag and Drop the following components into Layout Container:
 
 Unlock structure components.
 
-![aemdc-comp-str-unlock.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-comp-str-unlock.jpg)
+![aemdc-comp-str-unlock.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-comp-str-unlock.jpg)
 
 20) Allow templates - Author.
 
@@ -223,7 +223,7 @@ Unlock structure components.
 	
     /etc/designs/my-aem-project
 	
-![aemdc-page-properties.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-page-properties.jpg)
+![aemdc-page-properties.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-page-properties.jpg)
 
 - Click "Done" to save and close dialog.
 
@@ -246,4 +246,4 @@ Unlock structure components.
 - Select the Content Policies to be published in tandem.
 - Select Publish from the toolbar to complete the action.
 
-![aemdc-template-publish.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-template-publish.jpg)
+![aemdc-template-publish.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-template-publish.jpg)

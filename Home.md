@@ -34,7 +34,7 @@ To configurate AEMDC go to your parent maven project folder (for example `/my-ae
 
     aemdc config
 
-![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/aemdc-config.jpg)
+![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-config.jpg)
 
 This command creates an AEMDC configuration file with all possible properties and default values. In case your maven project has been created using AEM Lazybones Template Tool and there is a layzybones properties file then some property values from this file 
 
