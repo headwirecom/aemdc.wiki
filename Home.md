@@ -141,7 +141,7 @@ Below are all of the possible template configuration properties available in the
 | Command menu list               | yes       | COMMAND_MENU        | ''      | COPY_DIR, COPY_FILE, COPY_FILES, CREATE_FILE_FROM_RESOURCE, REPLACE_PH, REPLACE_PATH_PH, HELP |
 | Template structure              | yes       | TEMPLATE_STRUCTURE  | DIR     | DIR, FILE       |
 | Default placeholders            | no        | _\<placeholder-name\> | ''    | *               |
-| Compound templates list         | only for compound type | COMPOUND | ''    | <template-type>:<template-name>,... |
+| Compound templates list         | only for compound type | COMPOUND | ''    | \<template-type\>:\<template-name\>,... |
 
 All properties defined in the aemdc-config.properties such as `SOURCE_TYPES_FOLDER` for example can be used as placeholders in the template configuration.
 The reserved placeholders below can be also used in the template configuration file:
