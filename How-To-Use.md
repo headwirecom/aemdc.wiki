@@ -77,10 +77,23 @@ Click "Create" button to create a page component.
 
 6) Create paragraph component shells.
 
-    aemdc component component-model content/hero "comp-model=com.headwire.myaem.core.model.content.impl.HeroImpl"
-    aemdc component component-model content/graphicList "comp-model=com.headwire.myaem.core.model.impl.GraphicListImpl"
-    aemdc component component-model content/headings "comp-model=com.headwire.myaem.core.model.content.impl.HeadingsImpl"
-    aemdc component component-js content/tagline
+Create "Hero" component
+
+![aemdcgui-component-hero.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-hero.jpg)
+
+Create "GraphicList" component
+
+![aemdcgui-component-graphiclist.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-graphiclist.jpg)
+
+Create "Headings" component
+
+![aemdcgui-component-headings.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-headings.jpg)
+
+Create "Tagline" component
+
+![aemdcgui-component-tagline.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-tagline.jpg)
+
+The result project component structure will look like
 
 ![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-comp-shells.jpg)
 
