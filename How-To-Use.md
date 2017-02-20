@@ -57,7 +57,7 @@ Modify the aemdc-file templates as needed for your project and restart `aemdcgui
 
 ![aemdcgui-confstr-preview.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-confstr-preview.jpg)
 
-Click "Create" button and the "log" tab shows the result log.
+Click "Create" button to create the result resources. The "log" tab shows the result log.
 
 ![aemdcgui-confstr-log.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-confstr-log.jpg)
 
@@ -67,7 +67,13 @@ If desired, rename the "aemdc-page" template-type.
 
 5) Create structured page component.
 
-    aemdc component component-page page/page
+![aemdcgui-component-page.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-page.jpg)
+
+"Preview" button shows the expected result file structure in the "preview" tab.
+
+![aemdcgui-component-page-preview.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-page-preview.jpg)
+
+Click "Create" button to create a page component.
 
 6) Create paragraph component shells.
 
