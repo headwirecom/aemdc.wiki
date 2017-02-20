@@ -41,7 +41,7 @@ Modify it for your needs, for example
     aemdcgui
 
 In the interactive mode clone the "aemdc-files" placeholders project from GitHub. 
-![aemdc-files-gitclone.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-files-gitclone.jpg)
+![aemdcgui-files-gitclone.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-files-gitclone.jpg)
 
 Or use git clone command
  
