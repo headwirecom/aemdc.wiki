@@ -117,7 +117,8 @@ The result project models structure will look like
 
 8) Create site root content page.
 
-Our custom Landing Page editable template `/conf/my-aem-project/settings/wcm/templates/landingpage` will be used for site root content page. Landing Page editable template itself will be created later.
+Our custom Landing Page editable template will be used for site root content page. Landing Page editable template itself will be created later under
+`/conf/my-aem-project/settings/wcm/templates/landingpage`
 
 ![aemdcgui-contentpage-siteroot.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-contentpage-siteroot.jpg)
 
