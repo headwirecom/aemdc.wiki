@@ -95,15 +95,25 @@ Create "Tagline" component
 
 The result project component structure will look like
 
-![aemdc-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-comp-shells.jpg)
+![aemdcgui-comp-shells.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-comp-shells.jpg)
 
 7) Create component model shells.
 
-    aemdc model wcmusepojo content/hero
-    aemdc model resourcemodel GraphicList
-    aemdc model requestmodel content/Headings
+Create "Hero" component model
 
-![aemdc-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-models.jpg)
+![aemdcgui-model-hero.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-model-hero.jpg)
+
+Create "GraphicList" component model
+
+![aemdcgui-model-graphiclist.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-model-graphiclist.jpg)
+
+Create "Headings" component model
+
+![aemdcgui-model-headings.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-model-headings.jpg)
+
+The result project models structure will look like
+
+![aemdcgui-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-models.jpg)
 
 8) Create site root content page.
 
