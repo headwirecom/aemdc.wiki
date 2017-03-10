@@ -17,11 +17,11 @@ AEM Developer Companion (AEMDC) can be used to quickly create any resource in yo
 
 ## Install
 
-Download the last released AEMDC binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases).
+Download the most recently released AEMDC binary ".zip" or "tar.gz" file from (https://github.com/headwirecom/aemdc/releases).
 
 Extract the binary to your `tools / "Program Files"` directory.
 
-Set the JAVA_HOME and GIT_HOME global ENV variables, as well as the path to AEMDC "bin" folder in the global PATH variable. In Windows it must be under `Systems Properties -> Advanced -> Environmental Variables -> User/System Variables`. You can also set the PATH in your cmd/cygwin console start command file like:
+Set the JAVA_HOME and GIT_HOME global ENV variables, as well as the path to AEMDC "bin" folder in the global PATH variable. In Windows, you can set these variables under `Systems Properties -> Advanced -> Environmental Variables -> User/System Variables`. You can also set the PATH in your cmd/cygwin console like:
 
     set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_102
     set GIT_HOME=C:\Program Files\Git
@@ -30,17 +30,17 @@ Set the JAVA_HOME and GIT_HOME global ENV variables, as well as the path to AEMD
 
 ## Configuration
 
-To configurate AEMDC go to your parent maven project folder (for example `/my-aem-project`) and run the command:
+To configure AEMDC, go to your parent maven project folder (for example `/my-aem-project`) and run the command:
 
     aemdc config
 
 ![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-config.jpg)
 
-This command creates an AEMDC configuration file with all possible properties and default values. In case your maven project has been created using AEM Lazybones Template Tool and there is a layzybones properties file then some property values from this file 
+This command creates an AEMDC configuration file with all possible properties and default values. If your maven project was created using the AEM Lazybones Template Tool and there is a layzybones properties file, then some property values from this file 
 
     /my-aem-project/.lazybones/stored-params.properties
 
-will be transfered to the AEMDC configuration file. 
+will be automatically transferred to the AEMDC configuration file. 
     
     /my-aem-project/aemdc-config.properties
 
@@ -69,7 +69,7 @@ Below are all of the possible AEMDC configuration properties available in the cu
 | AEMDC Log level (ALL,TRACE,DEBUG,INFO,WARN,ERROR,OFF)         | LOG_LEVEL                          | INFO                                |
 
 
-All properties can be modified for your needs. Property name can be used as placeholder for definition other property values below it, for example
+All properties can be modified according to your needs. A property name can be used as placeholder for defining other property values below it. For example:
 
     TARGET_OSGI_SUBFOLDER=/configuration
     TARGET_JAVA_FOLDER=core/src/main/java
@@ -78,15 +78,17 @@ All properties can be modified for your needs. Property name can be used as plac
 
 ## Templates setup
 
-AEMDC allows the developer to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects and quickly setup a new project structure and contents using a sets of command lines or graphical user interface.
+AEMDC allows the developer to prepare different project patterns with placeholders such as AEMDC Files (https://github.com/headwirecom/aemdc-files) for your future AEM projects. Developers can then quickly set up a new project structure and its contents using a set of console commands or the AEMDC graphical user interface.
 
-Checkout the templates examples from the next GitHub repository and use them as templates basis for your project.
+Check out the templates examples from the aemdc-files GitHub repository and use them as the basis for your project:
 
 	https://github.com/headwirecom/aemdc-files 
 
-Each template must have a structure as follows:
+Each template should be structured as follows:
 
 ### 1. Configuration files.
+
+Templates may inherit properties from their parent template type. These properties can be defined here:
 
 	/<template-type>/config.properties
 
@@ -110,7 +112,7 @@ Example:
 	_targetname={{targetname}}
 	_componentGroup={{TARGET_PROJECT_APPS_FOLDER}}
 
-Template own configuration file which properties have more priority in compare with template type config properties.
+Each template may also have its own configuration file which takes precedence over the properties defined in the template type configuration:
 
 	/<template-type>/<template-name>/config.properties
 	
@@ -143,7 +145,7 @@ Below are all of the possible template configuration properties available in the
 | Default placeholders            | no        | _\<placeholder-name\> | ''    | *               |
 | Compound templates list         | only for compound type | COMPOUND | ''    | \<template-type\>:\<template-name\>,... |
 
-All properties defined in the aemdc-config.properties such as `SOURCE_TYPES_FOLDER` for example can be used as placeholders in the template configuration.
+All properties defined in the aemdc-config.properties, e.g. `SOURCE_TYPES_FOLDER`, can be used as placeholders in the template configuration.
 The reserved placeholders below can be also used in the template configuration file:
 
 	{{targetCompModel}}
@@ -164,13 +166,15 @@ The reserved placeholders below can be used inside of template files:
 
 ### 2. Help for command line options and GUI.
 
+Each template type may provide help files to assist in development:
+
     /<template-type>/help/help-type.txt
     /<template-type>/help/help-name.txt
     /<template-type>/help/help-targetname.txt
     /<template-type>/help/help-args.txt
     /<template-type>/help/help-gui.txt
 
-Also possible to add templates own help.
+Individual templates may also provide their own help files:
 
 	/<template-type>/<template-name>/help/help-type.txt
 	/<template-type>/<template-name>/help/help-name.txt
