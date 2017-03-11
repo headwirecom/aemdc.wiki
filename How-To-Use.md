@@ -1,6 +1,6 @@
 ## AEM project creation
 
-As an example on how to use AEMDC the steps below show the integration of "Template 1: Landing Page" from 
+As an example of how to use AEMDC, the steps below show the integration of "Template 1: Landing Page" from 
 
 	https://standards.usa.gov/page-templates/#landing-page
 
@@ -27,16 +27,16 @@ Go to parent project "/my-aem-project" and create a configuration file:
 
 ![aemdc-config.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-config.jpg)
 
-This command creates the next configuration file.
+This command creates the following configuration file:
     
     /my-aem-project/aemdc-config.properties
 
-Modify it for your needs, for example
+Modify it according to your needs; for example:
 
     TARGET_JAVA_PACKAGE_FOLDER={{TARGET_JAVA_FOLDER}}/com/headwire/myaem/core
     TARGET_OSGI_SUBFOLDER=/configuration
 
-3) Start AEMDC GUI and checkout project with placeholders.
+3) Start the AEMDC GUI and checkout project with placeholders.
 
     aemdcgui
 
@@ -49,15 +49,15 @@ Or use git clone command
  
 Modify the aemdc-file templates as needed for your project and restart `aemdcgui`
 
-4) Create AEM editable template structure with a template-type.
+4) Create an AEM editable template structure with a template-type.
 
 ![aemdcgui-confstr.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-confstr.jpg)
 
-"Preview" button shows the expected result file structure in the "preview" tab.
+The "Preview" button shows the expected result file structure in the "preview" tab.
 
 ![aemdcgui-confstr-preview.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-confstr-preview.jpg)
 
-Click "Create" button to create the result resources. The "log" tab shows the result log.
+Click the "Create" button to create the resources. The "log" tab shows the result log.
 
 ![aemdcgui-confstr-log.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-confstr-log.jpg)
 
@@ -65,31 +65,31 @@ If desired, rename the "aemdc-page" template-type.
 
 ![aemdc-page-template-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-page-template-type.jpg)
 
-5) Create structured page component.
+5) Create a structured page component.
 
 ![aemdcgui-component-page.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-page.jpg)
 
-"Preview" button shows the expected result file structure in the "preview" tab.
+The "Preview" button shows the expected result file structure in the "preview" tab.
 
 ![aemdcgui-component-page-preview.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-page-preview.jpg)
 
-Click "Create" button to create a page component.
+Click the "Create" button to create a page component.
 
 6) Create paragraph component shells.
 
-Create "Hero" component
+Create a "Hero" component
 
 ![aemdcgui-component-hero.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-hero.jpg)
 
-Create "GraphicList" component
+Create a "GraphicList" component
 
 ![aemdcgui-component-graphiclist.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-graphiclist.jpg)
 
-Create "Headings" component
+Create a "Headings" component
 
 ![aemdcgui-component-headings.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-headings.jpg)
 
-Create "Tagline" component
+Create a "Tagline" component
 
 ![aemdcgui-component-tagline.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-component-tagline.jpg)
 
@@ -99,36 +99,36 @@ The result project component structure will look like
 
 7) Create component model shells.
 
-Create "Hero" component model
+Create a "Hero" component model
 
 ![aemdcgui-model-hero.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-model-hero.jpg)
 
-Create "GraphicList" component model
+Create a "GraphicList" component model
 
 ![aemdcgui-model-graphiclist.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-model-graphiclist.jpg)
 
-Create "Headings" component model
+Create a "Headings" component model
 
 ![aemdcgui-model-headings.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-model-headings.jpg)
 
-The result project models structure will look like
+The resulting project models structure will look like this:
 
 ![aemdcgui-models.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-models.jpg)
 
-8) Create site root content page.
+8) Create the site root content page.
 
-Our custom Landing Page editable template will be used for site root content page. Landing Page editable template itself will be created later under
+Our custom Landing Page editable template will be used for site root content page. The Landing Page editable template itself will be created later under
 `/conf/my-aem-project/settings/wcm/templates/landingpage`
 
 ![aemdcgui-contentpage-siteroot.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-contentpage-siteroot.jpg)
 
-The result project content root structure will look like
+The resulting project content root structure will look like this:
 
 ![aemdcgui-content-siteroot.jpg](https://github.com/headwirecom/aemdc/wiki/images/gui/aemdcgui-content-siteroot.jpg)
 
 9) Create policies for editable templates.
 
-Update policies as needed to allow components for your editable templates. Modify the next resource
+Update policies as needed to allow components for your editable templates. Modify the following resource:
 	
     /conf/my-aem-project/settings/wcm/policies/.content.xml
 
@@ -145,7 +145,7 @@ Update policies as needed to allow components for your editable templates. Modif
 
 ![aemdc-hero-html.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-hero-html.jpg)
 
-Put field definition in to components dialogs.
+Put field definitions into components dialogs.
 
 ![aemdc-hero-dialog.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-hero-dialog.jpg)
 
@@ -164,13 +164,13 @@ Put field definition in to components dialogs.
 
 14) Create designs assets.
 
-Put HTML static images and fonts to designs folder under
+Put HTML static images and fonts into the designs folder under
   
     /etc/designs/my-aem-project
 
 ![aemdc-designs.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-designs.jpg)
 
-15) Create client library for JavaScript and CSS used in your site under
+15) Create a client library for JavaScript and CSS used in your site under
 
     /etc/clientlibs/my-aem-project/main
 
@@ -192,9 +192,9 @@ with
     <filter root="/etc/designs/my-aem-project"/>
     <filter root="/etc/clientlibs/my-aem-project"/>
 
-17) Deploy project to AEM.
+17) Deploy the project to AEM.
 
-In the root of "my-aem-project" project run
+In the root of "my-aem-project" project, run:
 
     mvn clean install -PautoInstallPackage
 
@@ -213,13 +213,13 @@ Go to the Template console at
 ![aemdc-create-template.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-create-template.jpg)
 
 - Select Folder "my-aem-project" and click to "Create" to create a new template.
-- Select "AEMDC HTML5 Page" template Type, click to "Next".
+- Select the "AEMDC HTML5 Page" template and click "Next".
 
 ![aemdc-page-type.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-page-type.jpg)
 
 - Complete the Template Details with Template Name: "landingpage" and Description: "Editable template for Landing Page".
-- Select Create. A confirmation will be shown, select Done to return to the template console.
-- Select the new created template "landingpage".
+- Select Create. A confirmation will be shown; select Done to return to the template console.
+- Select the newly created template "landingpage".
 - Select Enable from the Toolbar, and again in the confirmation dialog.
 
 ![aemdc-landingpage-enabled.jpg](https://github.com/headwirecom/aemdc/wiki/images/cmd/aemdc-landingpage-enabled.jpg)
@@ -228,7 +228,7 @@ Go to the Template console at
 
     http://localhost:4502/editor.html/conf/my-aem-project/settings/wcm/templates/landingpage/structure.html
 
-Drag and Drop the following components into Layout Container:
+Drag and Drop the following components into a Layout Container:
 
     /apps/my-aem-project/components/content/hero
     /apps/my-aem-project/components/content/tagline
@@ -251,13 +251,13 @@ Unlock structure components.
 	
 - Open Properties of this page (in the left top corner)
 - Open the Advanced tab.
-- Under Template Settings use Add field to specify the path(s) to your template(s).  
+- Under Template Settings, use Add field to specify the path(s) to your template(s).  
 
     /conf/my-aem-project/settings/wcm/templates/.*
 
-21) Setup the designs - Author.
+21) Set up the designs - Author.
 
-- In the same Advanced tab under Settings specify the path to your designs.  
+- In the same Advanced tab under Settings, specify the path to your designs.  
 	
     /etc/designs/my-aem-project
 	
